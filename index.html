@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Cardápio · Black Dog English Pub</title>
+  <meta name="description" content="Cardápio do Black Dog English Pub: sanduíches, petiscos, opções vegetarianas, drinks e doses.">
+  <meta name="theme-color" content="#0d0d0d">
+  <meta property="og:title" content="Cardápio · Black Dog English Pub">
+  <meta property="og:description" content="Sanduíches, petiscos, drinks e muito mais.">
+  <meta property="og:image" content="og-capa.jpg">
+  <link rel="icon" type="image/png" href="logo.png">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="hero">
+    <img class="hero__bg" src="hero-food.jpg" alt="">
+    <div class="hero__shade"></div>
+    <div class="hero__content">
+      <img class="hero__logo" src="logo.png" alt="Black Dog">
+      <h1 class="hero__title grunge" data-i18n="menu">Cardápio</h1>
+      <p class="hero__script">menu / menú</p>
+    </div>
+    <div class="lang" role="group" aria-label="Idioma / Language">
+      <button data-lang="pt" aria-pressed="true">PT</button>
+      <button data-lang="en" aria-pressed="false">EN</button>
+      <button data-lang="es" aria-pressed="false">ES</button>
+    </div>
+  </header>
+
+  <nav class="tabs" id="tabs" aria-label="Categorias"></nav>
+
+  <main id="menu"></main>
+
+  <section class="beers">
+    <h2 class="beers__title grunge"><span data-i18n="beers">Cervejas</span></h2>
+    <p class="beers__note" data-i18n="beersNote">Consulte as opções no balcão</p>
+  </section>
+
+  <footer class="footer">
+    <div class="legend">
+      <span class="badge badge--lactose" title="Lactose">L</span><span data-i18n="lactose">Contém lactose</span>
+      <span class="badge badge--gluten" title="Glúten">G</span><span data-i18n="gluten">Contém glúten</span>
+      <span class="badge badge--veg" title="Vegetariano">V</span><span data-i18n="veg">Vegetariano</span>
+    </div>
+    <img class="footer__logo" src="logo.png" alt="Black Dog English Pub">
+    <p class="footer__note" data-i18n="footer">Preços em reais (R$). Imagens meramente ilustrativas.</p>
+  </footer>
+
+  <script src="menu-data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
